@@ -7,6 +7,8 @@ I don't just want to *use* AI – I'm learning to **build it myself**, hands-on,
 AI that makes **e-commerce processes more efficient in mid-sized companies** – the businesses that are too big for manual work, but too small for large AI teams.
 
 Starting points I'm exploring:
+- Go-to-market: launch plans, channel and pricing scenarios, campaign briefs
+- Competitor screening: assortment, price and promotion tracking, summarised weekly
 - Product content and data enrichment
 - Customer service triage and draft replies
 - Order, return and stock exceptions flagged before they cost money
